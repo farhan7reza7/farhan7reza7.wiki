@@ -22,3 +22,7 @@ My latest contribution for our community is the **`if-follow-package`**, a `Java
 - **Intuitive API:** Simplifying managing followers and followings on GitHub, it acts as Github plugin for follow control.
 - **Cross-Platform Compatibility:** Seamlessly integrates with JavaScript projects on various platforms.
 - **Positive Community Impact:** Worth trusting and can be used by developers worldwide.
+
+### Contact Farhan Reza:
+[![Farhan Reza's GitHub](https://img.shields.io/badge/GitHub-FarhanReza-blue)](https://github.com/farhan7reza7)
+[![Farhan Reza's LinkedIn](https://img.shields.io/badge/LinkedIn-FarhanReza-blue)](https://www.linkedin.com/in/farhan7reza7/)
