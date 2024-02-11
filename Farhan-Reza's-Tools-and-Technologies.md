@@ -1,6 +1,6 @@
 ## Welcome to [Farhan Reza](https://github.com/farhan7reza7) wiki👋
 
-### Tools and Technologies [Farhan Reza]((https://github.com/farhan7reza7)) use:
+### Tools and Technologies [Farhan Reza](https://github.com/farhan7reza7) use:
 
 #### `Programming Languages:`
 <p align="left">
@@ -48,6 +48,8 @@
   <img src="https://img.icons8.com/?size=96&id=emezZ8DDFo8A&format=png" alt="Microsoft Copilot" title="Microsoft Copilot" width="50" height="50"/>
   <img src="https://cdn3.iconfinder.com/data/icons/it-and-user-interface/48/3-dots_icon-128.png" title="etc." alt="etc." width="50" height="50"/>
 </p>
+
+### Contact Farhan Reza:
 
 [![Farhan Reza's GitHub](https://img.shields.io/badge/GitHub-FarhanReza-blue)](https://github.com/farhan7reza7)
 [![Farhan Reza's LinkedIn](https://img.shields.io/badge/LinkedIn-FarhanReza-blue)](https://www.linkedin.com/in/farhan7reza7/)
